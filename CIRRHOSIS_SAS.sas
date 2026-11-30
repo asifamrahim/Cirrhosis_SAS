@@ -90,7 +90,6 @@ data clinical_trial;
   set clinical_trial;
 
   /* Check and replace missing values with specified values */
-  if missing(Drug) then Drug = "1";
   if missing(Ascites) then Ascites = "0";
   if missing(Hepatomegaly) then Hepatomegaly = "1";
   if missing(Spiders) then Spiders = "0";
